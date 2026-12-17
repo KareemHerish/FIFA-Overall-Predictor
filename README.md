@@ -52,7 +52,7 @@ The full comparison is in the notebook.
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/fifa-overall-predictor.git
+git clone https://github.com/KareemHerish/FIFA-Overall-Predictor.git
 cd fifa-overall-predictor
 
 python -m venv .venv
