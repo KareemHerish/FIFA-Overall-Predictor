@@ -1,4 +1,4 @@
-# ⚽ FIFA 22 Overall Rating Predictor
+# ⚽ FIFA 22 Overall Rating Predictor 
 
 Predict a FIFA 22 player's **Overall rating** from their profile and attributes.
 The project covers the full workflow: data cleaning, exploratory analysis, feature engineering,
